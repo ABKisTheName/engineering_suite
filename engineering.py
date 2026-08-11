@@ -53,7 +53,7 @@ class Pipe:
     """
     Represents a circular pipe segment and evaluates fluid flow hydraulics.
     """
-    def init(self, diameter: float, length: float, roughness: float = 0.000045):
+    def __init__(self, diameter: float, length: float, roughness: float = 0.000045):
         """
         Initializes Pipe dimensions in standard SI units (meters).
         Default roughness = 0.000045 m (commercial steel).
