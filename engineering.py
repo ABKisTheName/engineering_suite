@@ -21,7 +21,7 @@ class Fluid:
         "Glycerine (20°C)": {"density": 1261.0, "viscosity": 1.412000},
     }
 
-    def init(self, name: str, density: float, viscosity: float):
+    def __init__(self, name: str, density: float, viscosity: float):
         """
         Initializes a Fluid object with density (kg/m³) and dynamic viscosity (Pa·s).
         """
